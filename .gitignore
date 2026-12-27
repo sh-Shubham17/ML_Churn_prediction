@@ -1,0 +1,15 @@
+.DS_Store
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+*.executed.ipynb
+
+# Intermediate files produced by the original notebook
+bank_churners.csv
+df1.csv
+df2_outs.csv
